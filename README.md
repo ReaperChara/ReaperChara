@@ -50,13 +50,13 @@
 ### &#x1F3C6; Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ReaperChara&theme=matrix&no-frame=true&row=1&margin-w=8" width="100%" alt="trophies" />
+  <!-- <img src="https://github-profile-trophy.vercel.app/?username=ReaperChara&theme=matrix&no-frame=true&row=1&margin-w=8" width="100%" alt="trophies" -->
 </p>
 
 ### &#x1F4C8; Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ReaperChara&bg_color=0d1117&color=9ca3af&line=00ff9f&point=00ff9f&area=true&area_color=003d2a&hide_border=true" width="100%" alt="graph" />
+  <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=ReaperChara&bg_color=0d1117&color=9ca3af&line=00ff9f&point=00ff9f&area=true&area_color=003d2a&hide_border=true" width="100%" alt="graph" /> -->
 </p>
 
 ---
@@ -67,5 +67,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=bottom&color=0:00ff9f,50:003d2a,100:0d1117&height=110&section=footer" width="100%" alt="footer" />
+  <!-- <img src="https://capsule-render.vercel.app/api?type=bottom&color=0:00ff9f,50:003d2a,100:0d1117&height=110&section=footer" width="100%" alt="footer" /> --->
 </p>
