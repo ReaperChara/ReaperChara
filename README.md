@@ -50,7 +50,7 @@
 ### &#x1F3C6; Trophies
 
 <p align="center">
-  <!-- <img src="https://github-profile-trophy.vercel.app/?username=ReaperChara&theme=matrix&no-frame=true&row=1&margin-w=8" width="100%" alt="trophies" -->
+  <!-- <img src="https://github-profile-trophy.vercel.app/?username=ReaperChara&theme=matrix&no-frame=true&row=1&margin-w=8" width="100%" alt="trophies" /> -->
 </p>
 
 ### &#x1F4C8; Activity
@@ -67,5 +67,5 @@
 </p>
 
 <p align="center">
-  <!-- <img src="https://capsule-render.vercel.app/api?type=bottom&color=0:00ff9f,50:003d2a,100:0d1117&height=110&section=footer" width="100%" alt="footer" /> --->
+  <!-- <img src="https://capsule-render.vercel.app/api?type=bottom&color=0:00ff9f,50:003d2a,100:0d1117&height=110&section=footer" width="100%" alt="footer" /> -->
 </p>
