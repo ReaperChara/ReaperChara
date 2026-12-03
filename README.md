@@ -44,7 +44,7 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ReaperChara&show_icons=true&theme=react&bg_color=0d1117&hide_border=true&title_color=00ff9f&icon_color=00ff9f" height="165" alt="stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReaperChara&layout=compact&theme=react&bg_color=0d1117&hide_border=true&title_color=00ff9f" height="165" alt="langs" />
-  <img src="https://streak-stats.demolab.com?user=ReaperChara&theme=react&background=0d1117&hide_border=true&ring=00ff9f&fire=00ff9f&currStreakLabel=ffffff&border=0d1117" height="165" alt="streak" />
+  <!-- <img src="https://streak-stats.demolab.com?user=ReaperChara&theme=react&background=0d1117&hide_border=true&ring=00ff9f&fire=00ff9f&currStreakLabel=ffffff&border=0d1117" height="165" alt="streak" /> -->
 </p>
 
 ### &#x1F3C6; Trophies
