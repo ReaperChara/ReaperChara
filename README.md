@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=00FF9F&center=true&vCenter=true&width=620&lines=Security+Researcher+%7C+Ethical+Hacker;Computer+Engineer;Game+%26+App+Developer;C%23+%C2%B7+Python+%C2%B7+Linux" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=00FF9F&center=true&vCenter=true&width=620&lines=Security+Researcher+%7C+Ethical+Hacker;Computer+Engineer;Games+%C2%B7+Apps+%C2%B7+Embedded+Systems;Mute+Daemon+Studios" alt="typing" />
 </p>
 
 ---
